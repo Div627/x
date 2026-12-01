@@ -1,0 +1,19 @@
+packages/x-markdown/src/XMarkdown/__tests__/Parser.test.ts
+  s_d38149cae670a4::t_98b1f340d072e8 24-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e8c752d7ae3e29441716264bac239fca4ce56503",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
