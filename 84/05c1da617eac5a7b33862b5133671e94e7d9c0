@@ -1,0 +1,47 @@
+packages/x-markdown/src/XMarkdown/hooks/useHighlightFade.ts
+  s_d38149cae670a4::t_53a4159fcae3e4 1-29,33-41,44-64
+  s_d38149cae670a4::t_fa15415f686c43 30-32,42-43
+packages/x/docs/x-markdown/demo/streaming/animation.tsx
+  s_d38149cae670a4::t_fcb5cec5b1e46c 4,78,122-123,125-131,187
+  s_d38149cae670a4::t_c8d5854a16f381 124
+packages/x-markdown/src/XMarkdown/animation/highlightFade.ts
+  s_d38149cae670a4::t_ea87ca25159b22 256-257
+  s_d38149cae670a4::t_968a28d24960a7 225
+  s_d38149cae670a4::t_fa15415f686c43 325,330-335,460-461,465-469,472
+  s_d38149cae670a4::t_1b52ecdbf407e2 1-224,226-255,258-324,326-329,336-459,462-464,470-471,473-483
+packages/x/docs/x-markdown/streaming.zh-CN.md
+  s_d38149cae670a4::t_66e30e88967df4 60,79-111
+  s_d38149cae670a4::t_8c31c1d6f8ac2f 112
+packages/x-markdown/src/XMarkdown/__tests__/highlightFade.test.tsx
+  s_d38149cae670a4::t_32236c5647714a 247-261,263-266,282-284
+  s_d38149cae670a4::t_65c0f71accc152 77-79
+  s_d38149cae670a4::t_2dc12512196686 39-40,43-44,50,54-59,118,245-246,285-295,305-310,312
+  s_d38149cae670a4::t_33f74eb63c2e12 52-53,296-304,311,345,350
+  s_d38149cae670a4::t_3f5929a029d46d 262,267-281
+  s_d38149cae670a4::t_285f3b553af5eb 133-135
+  s_d38149cae670a4::t_87bc443add237a 29-33,60,67,111,131,181,207
+  s_d38149cae670a4::t_06306dd9487ade 1-28,34-38,41-42,45-49,51,61-66,68-76,80-110,112-117,119-130,132,136-180,182-206,208-244,313-344,346-349,351-358
+packages/x-markdown/src/XMarkdown/interface.ts
+  s_d38149cae670a4::t_e391b74c7c2523 37-42
+packages/x/docs/x-markdown/streaming.en-US.md
+  s_d38149cae670a4::t_66e30e88967df4 60,79-111
+  s_d38149cae670a4::t_2314b1cfaab37f 112
+packages/x-markdown/src/XMarkdown/index.tsx
+  s_d38149cae670a4::t_044c1930f1dbde 2,6,109-123,169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8405c1da617eac5a7b33862b5133671e94e7d9c0",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
