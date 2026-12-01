@@ -1,0 +1,28 @@
+packages/x-markdown/src/XMarkdown/__tests__/index.test.tsx
+  s_d38149cae670a4::t_5619c9c733105a 99-102
+  s_0ef664df76aa27::t_b2ef108d7d5246 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f8ce85a99ff7b3c79b0c6cf080a06d55acc38abc",
+  "prompts": {},
+  "sessions": {
+    "s_0ef664df76aa27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7647f383-97fa-4925-b515-5650934e55bd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    },
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
