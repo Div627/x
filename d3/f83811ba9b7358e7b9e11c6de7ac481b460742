@@ -1,0 +1,21 @@
+packages/x-markdown/src/XMarkdown/hooks/useHighlightFade.ts
+  s_d38149cae670a4::t_e952cb802814e2 70-77
+packages/x-markdown/src/XMarkdown/__tests__/highlightFade.test.tsx
+  s_d38149cae670a4::t_e952cb802814e2 399-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d3f83811ba9b7358e7b9e11c6de7ac481b460742",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
