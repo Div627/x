@@ -1,0 +1,30 @@
+packages/x/package.json
+  s_d38149cae670a4::t_1f37ed3511b8bc 80
+  s_d38149cae670a4::t_ec5bc58f74b5bd 152
+package.json
+  s_d38149cae670a4::t_ec5bc58f74b5bd 38
+packages/x/components/actions/__tests__/__snapshots__/demo-extend.test.ts.snap
+  s_d38149cae670a4::t_dd579bd33677dc 167-168,171,217,219,368-369,372,418,420,1039-1040,1043,1089,1091,1234-1235,1238,1284,1286,1429-1430,1433,1479,1481
+packages/x/components/actions/__tests__/__snapshots__/demo.test.ts.snap
+  s_d38149cae670a4::t_928461ae5a424b 127-128,131,177,179,475-476,479,525,527,628-629,632,678,680,781-782,785,831,833
+packages/x/components/suggestion/__tests__/__snapshots__/demo-extend.test.ts.snap
+  s_d38149cae670a4::t_b03ace01c926b2 865
+packages/x/components/suggestion/__tests__/__snapshots__/demo.test.ts.snap
+  s_d38149cae670a4::t_f718447bb5fa96 213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ac79883883ebc76a140d159f322a295201a917f",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
