@@ -1,0 +1,19 @@
+packages/x/docs/x-markdown/demo/streaming/animation.tsx
+  s_d38149cae670a4::t_5ccc093a72478b 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c53f9d8ff0480a0e7eef1bd549d0ba643af19212",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
