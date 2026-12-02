@@ -1,0 +1,19 @@
+packages/x/components/mermaid/__tests__/index.test.tsx
+  s_d38149cae670a4::t_95cdb7c96dfff7 1313,1316-1317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4515b970923790470c42bf00ff70e4f34892ef9",
+  "prompts": {},
+  "sessions": {
+    "s_d38149cae670a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "237b8b9c-6c0e-427d-a44d-2cfcfd7c8d57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  }
+}
