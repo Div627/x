@@ -1,0 +1,24 @@
+LICENSE
+  s_9d33bd638e8c84::t_4ca7d5c92f1b43 1-22
+packages/x-card/LICENSE
+  s_9d33bd638e8c84::t_bfb1c440918157 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "51e0617c7625d8bf31adc52543cfe6fe29a1914b",
+  "prompts": {},
+  "sessions": {
+    "s_9d33bd638e8c84": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f05492f8-0855-4c84-ade2-66630d04244a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4ca7d5c92f1b43": 2
+  }
+}
