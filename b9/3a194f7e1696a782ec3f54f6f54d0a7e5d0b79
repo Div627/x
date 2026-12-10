@@ -1,0 +1,31 @@
+packages/x-markdown/src/XMarkdown/core/Parser.ts
+  s_135e8445b341a1::t_d7817282c6fc29 16-21
+  s_135e8445b341a1::t_75b6c0580f2445 23,25-26,30,34,131-142,144-160
+packages/x-markdown/src/XMarkdown/__tests__/cjkFriendly.test.tsx
+  s_135e8445b341a1::t_7e4d4d4f726aaa 79,81-100
+  s_135e8445b341a1::t_c13f81ec138fc8 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b93a194f7e1696a782ec3f54f6f54d0a7e5d0b79",
+  "prompts": {},
+  "sessions": {
+    "s_135e8445b341a1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa217846-4aa6-4835-8de4-b34b4d92aa5c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_75b6c0580f2445": 27,
+    "t_7e4d4d4f726aaa": 27,
+    "t_9e2be4b2060d22": 27,
+    "t_ae249e0fbfee19": 27,
+    "t_c13f81ec138fc8": 27,
+    "t_d7817282c6fc29": 27
+  }
+}
