@@ -22,6 +22,10 @@ packages/x-markdown/src/XMarkdown/__tests__/cjkFriendly.test.tsx
   s_135e8445b341a1::t_3a51401c06f1a8 99-117
 packages/x-markdown/.jest.js
   s_135e8445b341a1::t_b088027ab03195 15
+packages/x-markdown/package.json
+  s_135e8445b341a1::t_9a1b41b1d236da 60-61
+packages/x-markdown/src/XMarkdown/__tests__/compat.test.tsx
+  s_135e8445b341a1::t_9a1b41b1d236da 9,187-189
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -40,6 +44,7 @@ packages/x-markdown/.jest.js
   },
   "trace_turns": {
     "t_1a30a3c41cf615": 5,
+    "t_23ecc5de452515": 13,
     "t_32b2c3673af37e": 5,
     "t_393cec696a1711": 4,
     "t_3a51401c06f1a8": 5,
@@ -47,6 +52,7 @@ packages/x-markdown/.jest.js
     "t_5703f7f0d4edac": 4,
     "t_5760a6fb18cdcb": 4,
     "t_967ec52a522639": 5,
+    "t_9a1b41b1d236da": 13,
     "t_b088027ab03195": 4,
     "t_b90dba133eec96": 5,
     "t_d0a192532dc349": 5,
