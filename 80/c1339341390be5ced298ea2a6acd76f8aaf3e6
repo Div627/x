@@ -1,0 +1,55 @@
+packages/x/docs/x-markdown/examples.en-US.md
+  s_135e8445b341a1::t_32b2c3673af37e 22,44
+packages/x/docs/x-markdown/examples.zh-CN.md
+  s_135e8445b341a1::t_32b2c3673af37e 22,44
+packages/x-markdown/src/XMarkdown/core/Parser.ts
+  s_135e8445b341a1::t_967ec52a522639 1,13,16-17,83,88-92,97-100,112-113,115-120
+  s_135e8445b341a1::t_551522cf90a11a 2
+  s_135e8445b341a1::t_76a09ea85ed0ef 93-96,101-111,114,121-122
+packages/x-skill/skills-zh/x-markdown/reference/API.md
+  s_135e8445b341a1::t_32b2c3673af37e 18
+packages/x-markdown/src/XMarkdown/index.tsx
+  s_135e8445b341a1::t_967ec52a522639 30,93,103
+packages/x/docs/x-markdown/demo/codeDemo/cjk-friendly.tsx
+  s_135e8445b341a1::t_32b2c3673af37e 1-27
+packages/x-skill/skills/x-markdown/reference/API.md
+  s_135e8445b341a1::t_32b2c3673af37e 18
+packages/x-markdown/src/XMarkdown/interface.ts
+  s_135e8445b341a1::t_967ec52a522639 305-310
+packages/x-markdown/src/XMarkdown/__tests__/cjkFriendly.test.tsx
+  s_135e8445b341a1::t_b90dba133eec96 34-35,69,71,146
+  s_135e8445b341a1::t_d4b257f61ea825 1-33,36-68,70,72-98,118-145,147-150
+  s_135e8445b341a1::t_3a51401c06f1a8 99-117
+packages/x-markdown/.jest.js
+  s_135e8445b341a1::t_b088027ab03195 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "80c1339341390be5ced298ea2a6acd76f8aaf3e6",
+  "prompts": {},
+  "sessions": {
+    "s_135e8445b341a1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa217846-4aa6-4835-8de4-b34b4d92aa5c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a30a3c41cf615": 5,
+    "t_32b2c3673af37e": 5,
+    "t_393cec696a1711": 4,
+    "t_3a51401c06f1a8": 5,
+    "t_551522cf90a11a": 4,
+    "t_5703f7f0d4edac": 4,
+    "t_5760a6fb18cdcb": 4,
+    "t_967ec52a522639": 5,
+    "t_b088027ab03195": 4,
+    "t_b90dba133eec96": 5,
+    "t_d0a192532dc349": 5,
+    "t_d4b257f61ea825": 5
+  }
+}
