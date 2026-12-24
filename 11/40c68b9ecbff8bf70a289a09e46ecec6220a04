@@ -1,0 +1,24 @@
+packages/x-markdown/src/XMarkdown/__tests__/ssrHydration.test.tsx
+  s_cda31d67de639f::t_8ab5ebf1a80453 423,425,429-431,437-439
+  s_cda31d67de639f::t_6f96d06ccb7cd6 420,426-428,432-436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1140c68b9ecbff8bf70a289a09e46ecec6220a04",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f96d06ccb7cd6": 9,
+    "t_8ab5ebf1a80453": 9
+  }
+}
