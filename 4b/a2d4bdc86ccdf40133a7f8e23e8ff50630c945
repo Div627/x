@@ -1,0 +1,26 @@
+packages/x-markdown/src/XMarkdown/__tests__/ssrServer.test.tsx
+  s_cda31d67de639f::t_d434e4752dab2b 182-183,189-195
+  s_cda31d67de639f::t_4ddbfde4ac7bb6 196
+packages/x-markdown/src/XMarkdown/core/ssrSanitize.ts
+  s_cda31d67de639f::t_fc84918dfaeb96 1745,1761-1763,1804,1881-1883,1888,1895,1908
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4ba2d4bdc86ccdf40133a7f8e23e8ff50630c945",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d434e4752dab2b": 9,
+    "t_fc84918dfaeb96": 9
+  }
+}
