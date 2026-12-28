@@ -1,0 +1,22 @@
+packages/x/tests/setup.ts
+  s_cda31d67de639f::t_8df2f51e4142ce 61-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "da6fe1f6325bc247ff9af96f2d5b977d8edee9a3",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8df2f51e4142ce": 28
+  }
+}
