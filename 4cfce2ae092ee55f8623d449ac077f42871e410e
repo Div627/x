@@ -1,0 +1,87 @@
+packages/x-markdown/src/XMarkdown/__tests__/ssrServer.test.tsx
+  s_cda31d67de639f::t_cc53b300474897 1-7,10-97,100,104,110-111,113-114,117-118,122,125-126
+  s_cda31d67de639f::t_65e88e76436914 8-9
+  s_cda31d67de639f::t_f2346adc6c3aab 98-99,101-103,105-109,112,115-116,119-121,123-124
+packages/x-markdown/src/XMarkdown/__tests__/Renderer.test.ts
+  s_cda31d67de639f::t_3c9916b583b2a3 1697,1700,1705-1718,1720
+packages/x-markdown/src/XMarkdown/core/Renderer.ts
+  s_cda31d67de639f::t_81bf89605fdc06 272-280,289
+  s_cda31d67de639f::t_86cb2820d6d20c 9
+packages/x-markdown/src/XMarkdown/__tests__/ssrHydration.test.tsx
+  s_cda31d67de639f::t_8d7c72fc024f37 156,177
+  s_cda31d67de639f::t_b028bc2f6dc256 168-170,181,183-185,192-197
+  s_cda31d67de639f::t_47e8df35209a70 174-176,178-180,182,186-191
+  s_cda31d67de639f::t_ef4a05a46c1eda 171-173
+  s_cda31d67de639f::t_3f48dff7292ce5 153
+  s_cda31d67de639f::t_b76fff83c95a3a 73,79,91,97
+  s_cda31d67de639f::t_a7777b85736f9f 1,4,6,9-25,29-41,45-72,74-78,80-90,92-96,98-151,154-155,157-165,167,198-199
+  s_cda31d67de639f::t_0da24e35043f58 7-8
+  s_cda31d67de639f::t_a6b42a446229fe 2,5
+  s_cda31d67de639f::t_c92208011512fe 152,166
+  s_cda31d67de639f::t_8c9eef8c021d6a 3,26-28,42-44
+packages/x-markdown/tests/setupAfterEnv.ts
+  s_cda31d67de639f::t_c50daf10a23dc4 9-13
+packages/x-markdown/src/XMarkdown/__tests__/compat.test.tsx
+  s_cda31d67de639f::t_34ffa872964336 240-247,252
+  s_cda31d67de639f::t_ca0735257762e2 16,20
+packages/x-markdown/src/XMarkdown/core/ssrSanitize.ts
+  s_cda31d67de639f::t_b2412eacb24b1c 855-868,891
+  s_cda31d67de639f::t_a2dd3e3bed6eb4 563-575,577-627
+  s_cda31d67de639f::t_6c0901e90ae00e 724,729-731,761
+  s_cda31d67de639f::t_fc8f20861f8312 698-707,735-737,739-741,747-749,751-753,762-763,770
+  s_cda31d67de639f::t_79ca7e2195cf37 897
+  s_cda31d67de639f::t_81423b76841434 939
+  s_cda31d67de639f::t_0bbe4225f42c25 3
+  s_cda31d67de639f::t_ba295432bea5c0 875
+  s_cda31d67de639f::t_46037dbfa1632c 708
+  s_cda31d67de639f::t_0749bf95cce59c 1-2,4-562,576,628-697,709-723,725-728,732-734,738,742-746,750,754-760,764-769,771-854,869-874,876-890,892-896,898-938,940-968
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4cfce2ae092ee55f8623d449ac077f42871e410e",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0749bf95cce59c": 4,
+    "t_0bbe4225f42c25": 4,
+    "t_0da24e35043f58": 4,
+    "t_34ffa872964336": 4,
+    "t_3c9916b583b2a3": 4,
+    "t_3f48dff7292ce5": 3,
+    "t_46037dbfa1632c": 4,
+    "t_47e8df35209a70": 4,
+    "t_65e88e76436914": 4,
+    "t_6c0901e90ae00e": 4,
+    "t_79ca7e2195cf37": 4,
+    "t_81423b76841434": 4,
+    "t_81bf89605fdc06": 4,
+    "t_86cb2820d6d20c": 4,
+    "t_8c9eef8c021d6a": 4,
+    "t_8d7c72fc024f37": 4,
+    "t_a2dd3e3bed6eb4": 4,
+    "t_a6b42a446229fe": 4,
+    "t_a7777b85736f9f": 3,
+    "t_b028bc2f6dc256": 4,
+    "t_b2412eacb24b1c": 4,
+    "t_b47c2cb93e7eed": 3,
+    "t_b76fff83c95a3a": 4,
+    "t_ba295432bea5c0": 4,
+    "t_c50daf10a23dc4": 3,
+    "t_c92208011512fe": 4,
+    "t_ca0735257762e2": 4,
+    "t_cc53b300474897": 3,
+    "t_ef4a05a46c1eda": 4,
+    "t_f2346adc6c3aab": 4,
+    "t_fc8f20861f8312": 4
+  }
+}

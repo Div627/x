@@ -1,0 +1,39 @@
+packages/x-markdown/src/XMarkdown/__tests__/ssrHydration.test.tsx
+  s_cda31d67de639f::t_3800bf07cd1fa5 344,355-361,380-381,393-425
+  s_cda31d67de639f::t_b59338592e9217 382-392
+packages/x-markdown/src/XMarkdown/core/ssrSanitize.ts
+  s_cda31d67de639f::t_1d66a9cdbd3e46 18,20,30,34,43,57,61,75,96-97,100,104,111,164,790-802,807,1293-1294,1495-1496,1547-1554,1557-1562,1565,1569,1577-1583,1587-1591,1594,1598-1599,1601,1606,1625-1627,1692-1695,1726-1729,1734-1790,1796,1812,1816-1820,1828-1836,1839-1842,1854-1861,1865,1872-1876,1882,1931,1956,1960,1968-2030,2032-2065,2077-2086
+  s_cda31d67de639f::t_8354be37d0ce78 2031
+packages/x-markdown/src/XMarkdown/core/ssrSanitize.browser.ts
+  s_cda31d67de639f::t_a868bf19a1db85 1-12
+packages/x-markdown/package.json
+  s_cda31d67de639f::t_ffff5f527f7167 33-40
+packages/x-markdown/src/XMarkdown/__tests__/ssrServer.test.tsx
+  s_cda31d67de639f::t_c05124df62bd2d 98,100,111,117,130,134-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c3a5ffdb3f455d3e8ec1d7cd331d36008e22120f",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d66a9cdbd3e46": 9,
+    "t_3800bf07cd1fa5": 9,
+    "t_394b4f65aacbb2": 9,
+    "t_8354be37d0ce78": 9,
+    "t_a868bf19a1db85": 9,
+    "t_b59338592e9217": 9,
+    "t_c05124df62bd2d": 9,
+    "t_ffff5f527f7167": 9
+  }
+}

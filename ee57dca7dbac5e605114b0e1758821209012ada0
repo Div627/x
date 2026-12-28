@@ -1,0 +1,37 @@
+packages/x-markdown/src/XMarkdown/core/ssrSanitize.ts
+  s_cda31d67de639f::t_0f57b787113cbc 806,1378,1621-1637,1659-1664,1770-1772,1788-1794,1797,1799,1808,1810,1826-1827,1836-1838,1864-1865,1873,1887,1989,2014,2016-2026,2028-2034,2036-2038,2040-2046,2048-2053,2056-2059,2066-2087,2138,2141,2144
+  s_cda31d67de639f::t_4ab0afc82d9053 1783-1787,1875
+packages/x-markdown/src/XMarkdown/__tests__/ssrServer.test.tsx
+  s_cda31d67de639f::t_38fa6baaad69cb 137-138,141-183,185-187,189-199,201,205-209,211,245-303
+  s_cda31d67de639f::t_34c789a2fbdf06 184,188
+  s_cda31d67de639f::t_cadc6404348631 200,202-204,210,212-244
+  s_cda31d67de639f::t_40bda4744d5001 8
+  s_cda31d67de639f::t_fc568ebe8561c6 9
+packages/x-markdown/src/XMarkdown/__tests__/ssrHydration.test.tsx
+  s_cda31d67de639f::t_ec26d46b845af4 420-421,426-427,429,431,437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ee57dca7dbac5e605114b0e1758821209012ada0",
+  "prompts": {},
+  "sessions": {
+    "s_cda31d67de639f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "adae5ac0-608c-42c0-93be-45074785619d",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Div627 <chenyang_nn@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0f57b787113cbc": 9,
+    "t_34c789a2fbdf06": 9,
+    "t_38fa6baaad69cb": 9,
+    "t_40bda4744d5001": 9,
+    "t_4ab0afc82d9053": 9,
+    "t_cadc6404348631": 9,
+    "t_ec26d46b845af4": 9
+  }
+}
