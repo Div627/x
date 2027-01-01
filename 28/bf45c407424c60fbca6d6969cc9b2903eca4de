@@ -1,0 +1,85 @@
+packages/x-markdown/src/XMarkdown/core/FastBlockEngine.ts
+  s_3f3492bd433e91::t_f5617bf30aa542 194-197,588-591,598,600,719,721,725,727,731,733,761,763,827,833,853,856,858,861,876-881,888,890,892-893,895,904-905,911-912,916,922-926,931-934,939,945,947,949,953-955,957,977,979,984,986,1011,1017,1023,1025-1028
+  s_3f3492bd433e91::t_98bf8999a16e91 301-310,312-323
+  s_3f3492bd433e91::t_576c90bdf32c07 1-68,79-112,114-193,198-300,311,324-434,436-446,448-587,592-597,599,601-651,659-718,720,722-724,726,728-730,732,734-760,762,764-826,828-832,834-852,854-855,857,859-860,862-875,882-887,889,891,894,896-903,906-910,913-915,917-921,927-930,935-938,940-944,946,948,950-952,956,958-976,978,980-983,985,987-1010,1012-1016,1018-1022,1024,1029-1063,1065-1066
+  s_3f3492bd433e91::t_99623a873483ef 652-658,1064
+  s_3f3492bd433e91::t_14e478e68da8b6 69-78,113,435,447
+  s_3f3492bd433e91::t_6ac685ee03de1c 1067-1069
+packages/x-markdown/src/XMarkdown/index.tsx
+  s_3f3492bd433e91::t_a5fa7e0978dd45 3,57-92,178,180-186,188-196,202-204,206-207,210-212
+  s_3f3492bd433e91::t_c5bd46ac72add7 213
+packages/x-markdown/src/XMarkdown/__tests__/blockFastPath.test.tsx
+  s_3f3492bd433e91::t_264b0fe14a39c8 177,186
+  s_3f3492bd433e91::t_02ddee11bd5a7f 1-2,4-161,165-176,178-185,187-216
+  s_3f3492bd433e91::t_32e74e54a02b92 162-164
+  s_3f3492bd433e91::t_41feaac8119fc5 3
+packages/x-markdown/src/XMarkdown/core/index.ts
+  s_3f3492bd433e91::t_2fce9a61756892 1-3
+packages/x-markdown/src/XMarkdown/core/blockSplitter.ts
+  s_3f3492bd433e91::t_688899980eda81 1-341
+packages/x-markdown/src/XMarkdown/core/Parser.ts
+  s_3f3492bd433e91::t_0f79f8be68e997 113,121-124,131-168,179-190
+  s_3f3492bd433e91::t_718197c1eea365 191-192
+packages/x-markdown/src/plugins/Latex/index.ts
+  s_3f3492bd433e91::t_c85c5351c61291 11-13,43-68,152-156
+packages/x-markdown/src/XMarkdown/core/Renderer.ts
+  s_3f3492bd433e91::t_35585fc90a418d 147-149,151,155-169,173-176,294,314-325,327-338,341
+  s_3f3492bd433e91::t_85fbdffac721cd 339-340
+  s_3f3492bd433e91::t_6991d9ca9d1d71 326
+  s_3f3492bd433e91::t_337fc909a4c48b 342
+packages/x-markdown/src/XMarkdown/Section.tsx
+  s_3f3492bd433e91::t_089c6880059e04 2,5,7-10,15-16,18,20,22-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "28bf45c407424c60fbca6d6969cc9b2903eca4de",
+  "prompts": {},
+  "sessions": {
+    "s_3f3492bd433e91": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "96cc4254-50d2-41cc-a683-840297eae085",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_010b26359352d7": 3,
+    "t_02ddee11bd5a7f": 3,
+    "t_089c6880059e04": 4,
+    "t_0ca289da868d1f": 3,
+    "t_0f79f8be68e997": 4,
+    "t_14e478e68da8b6": 3,
+    "t_18d23e81ceb5e9": 3,
+    "t_264b0fe14a39c8": 3,
+    "t_28e17677dba31a": 3,
+    "t_2fce9a61756892": 4,
+    "t_32e74e54a02b92": 3,
+    "t_35585fc90a418d": 4,
+    "t_3adebb08e1d072": 3,
+    "t_3be940c4386508": 3,
+    "t_41feaac8119fc5": 3,
+    "t_461a44cb91d050": 3,
+    "t_4a520e5f100a4d": 3,
+    "t_576c90bdf32c07": 3,
+    "t_5ae69888267072": 3,
+    "t_64c53fdd1439ed": 3,
+    "t_688899980eda81": 4,
+    "t_691585a07a01e6": 3,
+    "t_718197c1eea365": 3,
+    "t_85fbdffac721cd": 3,
+    "t_98bf8999a16e91": 3,
+    "t_98e9f23d81f79d": 3,
+    "t_9956b1641d602f": 3,
+    "t_99623a873483ef": 3,
+    "t_a5fa7e0978dd45": 4,
+    "t_a6caa8a8b4bcfb": 3,
+    "t_c85c5351c61291": 4,
+    "t_d20e0cec350fdf": 3,
+    "t_d24a0428dd20f3": 3,
+    "t_d4bece91776a3d": 3,
+    "t_f5617bf30aa542": 3
+  }
+}
