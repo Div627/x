@@ -1,0 +1,27 @@
+packages/x-markdown/src/XMarkdown/__tests__/blockFastPath.test.tsx
+  s_3f3492bd433e91::t_1c3b433a93a52c 217-232
+  s_3f3492bd433e91::t_a47954af2fd38c 5
+packages/x-markdown/src/plugins/Latex/index.ts
+  s_3f3492bd433e91::t_6edc513d4c0ec6 154-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "735caee8ecefda002acf8555258aa69f892cffda",
+  "prompts": {},
+  "sessions": {
+    "s_3f3492bd433e91": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "96cc4254-50d2-41cc-a683-840297eae085",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c3b433a93a52c": 4,
+    "t_6edc513d4c0ec6": 4,
+    "t_a47954af2fd38c": 4
+  }
+}
