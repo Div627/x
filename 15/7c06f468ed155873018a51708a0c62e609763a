@@ -1,0 +1,47 @@
+packages/x-markdown/src/XMarkdown/core/Parser.ts
+  s_3f3492bd433e91::t_8da40c03e68c95 156
+  s_3f3492bd433e91::t_548454cea0d1fa 189-191
+  s_3f3492bd433e91::t_b9f6558380b699 116-129,183-188,192-193,200-201
+  s_3f3492bd433e91::t_3fbf9e6b305640 114,139-140,152,155,158-174,181-182,194,199
+  s_3f3492bd433e91::t_0dd19accb8ea66 115
+packages/x-markdown/src/XMarkdown/__tests__/blockFastPath.test.tsx
+  s_3f3492bd433e91::t_cbccb0144a2734 271-284,286-440
+  s_3f3492bd433e91::t_45859be6072ca1 222-235,238-248,285
+packages/x-markdown/src/plugins/Latex/index.ts
+  s_3f3492bd433e91::t_91c3c0e67458de 12-14,45,49-71,85-90,92,177-179,184-193
+packages/x-markdown/src/XMarkdown/core/blockSplitter.ts
+  s_3f3492bd433e91::t_a27a766d032a1d 6,10-11,24-26,28-29,33,36-37,40,43,46,49,51-58,64-98,115-116,134-145,149-150,162-165,168-170,173-178,180,182-188,204,214-215,217-221,226-240,265,280-341,352,358-359,370-371,386-387,394-396,400,406-407,410-411,443-444,450-452,455-456,461-479,481-483,485-486,491-496,498-499,503-505,509-519
+packages/x-markdown/src/XMarkdown/core/FastBlockEngine.ts
+  s_3f3492bd433e91::t_d407b661ed807d 104-118,138-156,207-238,240-247,251,256-267,296-297,299-302,326,330-335,395-396,403,406,426,499-530,559-567,578-580,743-746,753,758-767,781-783,795-802,819,896-898
+  s_3f3492bd433e91::t_1acd7f1030dcad 899-901,917,1029-1030
+packages/x-markdown/src/XMarkdown/index.tsx
+  s_3f3492bd433e91::t_c4c08924725ae8 71-74,188,190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "157c06f468ed155873018a51708a0c62e609763a",
+  "prompts": {},
+  "sessions": {
+    "s_3f3492bd433e91": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "96cc4254-50d2-41cc-a683-840297eae085",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3fbf9e6b305640": 9,
+    "t_45859be6072ca1": 9,
+    "t_548454cea0d1fa": 9,
+    "t_8da40c03e68c95": 9,
+    "t_91c3c0e67458de": 9,
+    "t_a27a766d032a1d": 9,
+    "t_b9f6558380b699": 9,
+    "t_c4c08924725ae8": 9,
+    "t_cbccb0144a2734": 9,
+    "t_d407b661ed807d": 9
+  }
+}
