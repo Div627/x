@@ -1,0 +1,28 @@
+packages/x-markdown/src/XMarkdown/core/FastBlockEngine.ts
+  s_3f3492bd433e91::t_04a41b8be8be0f 40-41,135-137,302,377,431-436,468-475,914-922,937-940,942
+packages/x-markdown/src/XMarkdown/core/blockSplitter.ts
+  s_3f3492bd433e91::t_d759ac976f667a 4-6,284,335-340,348
+packages/x-markdown/src/XMarkdown/__tests__/blockFastPath.test.tsx
+  s_3f3492bd433e91::t_b7036f1c510878 324-326,381-405,408,412,418,421,450,453,455,462,464,468,470-481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "e710cf45fd1de100bc7246b7b5da0c3f2490ab96",
+  "prompts": {},
+  "sessions": {
+    "s_3f3492bd433e91": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "96cc4254-50d2-41cc-a683-840297eae085",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04a41b8be8be0f": 9,
+    "t_b7036f1c510878": 9,
+    "t_d759ac976f667a": 9
+  }
+}
