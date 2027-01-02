@@ -1,0 +1,33 @@
+packages/x-markdown/src/XMarkdown/__tests__/blockFastPath.test.tsx
+  s_3f3492bd433e91::t_17ed3f888c65bc 1089-1172
+  s_3f3492bd433e91::t_d36d8266ed7ed7 7
+packages/x-markdown/src/XMarkdown/core/Renderer.ts
+  s_3f3492bd433e91::t_11dda3d13a65f7 34,38-53,149-151,162,177-184,303-306,312
+packages/x-markdown/src/XMarkdown/core/blockSplitter.ts
+  s_3f3492bd433e91::t_7884bd84755834 4-8,13-131,331-335,347-357,362-365
+packages/x-markdown/src/XMarkdown/index.tsx
+  s_3f3492bd433e91::t_c90d00a8d0e214 187,189-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "3c0ad0d949ef92d7d2f844e25d2fd1a9d7a55935",
+  "prompts": {},
+  "sessions": {
+    "s_3f3492bd433e91": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "96cc4254-50d2-41cc-a683-840297eae085",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "jinyang <jinyang.cy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11dda3d13a65f7": 11,
+    "t_17ed3f888c65bc": 11,
+    "t_7884bd84755834": 11,
+    "t_c90d00a8d0e214": 11,
+    "t_d36d8266ed7ed7": 11
+  }
+}
